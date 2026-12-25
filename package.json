@@ -1,0 +1,14 @@
+{
+  "name": "casino-lite-roulette",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Single-player European roulette with a Three.js wheel, server-side spins and local SQLite saves.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node server/local.ts",
+    "test": "node --test"
+  }
+}
