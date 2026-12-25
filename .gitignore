@@ -1,0 +1,28 @@
+# Locally generated data, caches and build outputs
+.data/
+*.sqlite*
+*.db
+*.db-*
+node_modules/
+dist/
+coverage/
+*.log
+*.tsbuildinfo
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db
+
+# Deployment and developer-specific files
+.wrangler/
+.openai/
+.dev.vars*
+.env*
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+.vscode/
+.idea/
